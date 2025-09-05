@@ -1,0 +1,7 @@
+pandas~=2.3.2
+numpy~=2.3.2
+elasticsearch~=9.1.0
+requests~=2.32.5
+langchain~=0.3.27
+sentence-transformers==2.7.0
+langchain-openai
